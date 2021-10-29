@@ -3,12 +3,11 @@ Welcome to the Habit Tracker App's wiki! Information regarding the app and the d
 ##Team Members
 
 
-| Member Name   | CCID          | Email                 |
-| ------------- | ------------- | --------------------- |
-| Leen Alzebdeh  | Content Cell  | alzebdeh@ualberta.ca  |
-| Riya  | Content Cell  | riyaben@ualberta.ca   |
-| Sai  | Content Cell  | ajerla@ualberta.ca    |
-| Hari   | Content Cell  | hbheeset@ualberta.ca  |
-| Gurick | Content Cell  | kooner@ualberta.ca    |
-| | Content Cell  | kooner@ualberta.ca    ​|
-
+| Member Name      | CCID     | Email                 |
+| ---------------- | -------- | --------------------- |
+| Leen Alzebdeh    | alzebdeh | alzebdeh@ualberta.ca  |
+| Riyaben Patel    | riyaben  | riyaben@ualberta.ca   |
+| Sai Ajerla       | ajerla   | ajerla@ualberta.ca    |
+| Hari Bheesetti   | hbheeset | hbheeset@ualberta.ca  |
+| Gurick Kooner    | kooner   | kooner@ualberta.ca    |
+| Hannah Desmarais | hdesmara | hdesmara@ualberta.ca  | 
