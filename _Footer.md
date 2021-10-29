@@ -1,6 +1,6 @@
 Welcome to the Habit Tracker App's wiki! Information regarding the app and the development process can be found here
 
-##Team Members
+## Team Members
 
 
 | Member Name      | CCID     | Email                 |
