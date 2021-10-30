@@ -34,3 +34,6 @@ Here is the Habit Tracker App's wiki. Information regarding the app, how to use 
 **Week 4** (starting Oct 25): Merge classes/ activities and test each class.
 > Meeting on 28 - 10 - 2021 to fix integration/ merge issues for home and login.
 
+## **Project Milestones**
+1. Project 1 Deliverables: 
+2. Project 2 Deliverables:
