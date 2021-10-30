@@ -35,5 +35,12 @@ Here is the Habit Tracker App's wiki. Information regarding the app, how to use 
 > Meeting on Oct 28, 2021 to fix integration/ merge issues for home and login.
 
 ## **Project Milestones**
-1. Project 1 Deliverables: 
+1. Project 1 Deliverables:
+   1. [Team Members List](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/team.txt)
 2. Project 2 Deliverables:
+   1. [User Interface Mockeup](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/ui_mockup.png)
+   2. [Storyboard Summary](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/StorySummary.pdf)
+   3. [Read Me and CRC cards](https://github.com/CMPUT301F21T25/AgileSprinters/tree/main/doc#readme)
+   4. [Product Backlog](https://github.com/CMPUT301F21T25/AgileSprinters/projects/1)
+3. Project 3 Deliverables:
+   1. A nested numbered list
