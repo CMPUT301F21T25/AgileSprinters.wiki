@@ -44,3 +44,5 @@ Here is the Habit Tracker App's wiki. Information regarding the app, how to use 
    4. [Product Backlog](https://github.com/CMPUT301F21T25/AgileSprinters/projects/1)
 3. Project 3 Deliverables:
    1. A nested numbered list
+
+## How to use the app
