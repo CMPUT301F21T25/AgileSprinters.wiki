@@ -12,12 +12,12 @@ Here is the Habit Tracker App's wiki. Information regarding the app, how to use 
 | Gurick Kooner      | kooner   | kooner@ualberta.ca    |
 | Hannah Desmarais   | hdesmara | hdesmara@ualberta.ca  | 
 
-## Roles of each member (Half-way checkpoint)
-* Leen: Create, test and integrate log in class/ activity, write wiki.\
-* Riyaben: create, test and integrate calendar's class/ activity.\
-* Sai: create, test and integrate the calendar's class/ activity.\
-* Hari: create, test and integrate register class/ activity, create base code for the project's classes, and create issues and the project board.\
-* Gurick: create, test and integrate the home class/ activity.\
+### Roles of each member (Half-way checkpoint)
+* Leen: Create, test and integrate log in class/ activity, write wiki.
+* Riyaben: create, test and integrate calendar's class/ activity.
+* Sai: create, test and integrate the calendar's class/ activity.
+* Hari: create, test and integrate register class/ activity, create base code for the project's classes, and create issues and the project board.
+* Gurick: create, test and integrate the home class/ activity.
 * Hannah: create, test and integrate the home class/ activity.
 
 ## Weekly goals and meetings
