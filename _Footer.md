@@ -21,9 +21,9 @@ Gurick: create, test and integrate the home class/ activity.\
 Hannah: create, test and integrate the home class/ activity.
 
 ### Team Meetings:
-Every Tuesday following the end of lab presentations
-7 - 10 - 2021\
-21 - 10 - 2021\
-23 - 10 - 2021\
-25 - 10 - 2021
+Every Tuesday following the end of lab presentations\
+7 - 10 - 2021: created backlog, assigned to each member what risks and priority levels to complete, planned the app's storyboard in Figma, and planned the layout of the program's classes.\
+22 - 10 - 2021: created a database in firestore and linked it to the project, discussed the method of authentication.\
+23 - 10 - 2021: fix errors in log in and register (Hari and Leen), create home (Hari, Hannah and Gurick).\
+28 - 10 - 2021: fix integration/ merge issues for home and login.
 
