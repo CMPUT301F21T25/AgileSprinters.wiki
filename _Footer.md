@@ -29,7 +29,7 @@ Hannah: create, test and integrate the home class/ activity.
 
 **Week 3** (starting Oct 18): Create base code for classes, connect the program to a firebase database, everyone starts developing their assigned class/ activity.
 > Meeting on 22 - 10 - 2021 to accomplish the set goals and to decide on the method of authentication.\
-> Meeting on 23 - 10 - 2021 to fix errors in log in and register (Hari and Leen), create home (Hari, Hannah and Gurick) and create Calendar (Sai and Riyaben).\
+> Meeting on 23 - 10 - 2021 to fix errors in log in and register (Hari and Leen), create home (Hari, Hannah and Gurick) and create Calendar (Sai and Riyaben).
 
 **Week 4** (starting Oct 25): Merge classes/ activities and test each class.
 > Meeting on 28 - 10 - 2021 to fix integration/ merge issues for home and login.
