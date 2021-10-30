@@ -18,7 +18,7 @@ Riyaben: create, test and integrate calendar's class/ activity.\
 Sai: create, test and integrate the calendar's class/ activity.\
 Hari: create, test and integrate register class/ activity, create base code for the project's classes, and create issues and the project board.\
 Gurick: create, test and integrate the home class/ activity.\
-Hannah: create, test and integrate the home class/ activity.\
+Hannah: create, test and integrate the home class/ activity.
 
 ### Team Meetings:
 Every Tuesday following the end of lab presentations
