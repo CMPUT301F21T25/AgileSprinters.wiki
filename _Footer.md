@@ -12,7 +12,7 @@ Here is the Habit Tracker App's wiki. Information regarding the app, how to use 
 | Gurick Kooner      | kooner   | kooner@ualberta.ca    |
 | Hannah Desmarais   | hdesmara | hdesmara@ualberta.ca  | 
 
-### Roles of each member (Half-way checkpoint)
+### Roles of Each Member (Half-way checkpoint)
 * Leen: Create, test and integrate log in class/ activity, write wiki.
 * Riyaben: create, test and integrate calendar's class/ activity.
 * Sai: create, test and integrate the calendar's class/ activity.
@@ -20,7 +20,7 @@ Here is the Habit Tracker App's wiki. Information regarding the app, how to use 
 * Gurick: create, test and integrate the home class/ activity.
 * Hannah: create, test and integrate the home class/ activity.
 
-## Weekly goals and meetings
+## Weekly Goals and Meetings
 **Week 1** (starting Oct 4): plan out the structure of the program, including classes/ activities. Plan out the app's layout in Figma and stories' priorities and risk.
 > Meeting on Oct 7, 2021 to accomplish the set goals.
 
