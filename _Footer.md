@@ -1,4 +1,4 @@
-Welcome to the Habit Tracker App's wiki! Information regarding the app and the development process can be found here
+Here is the Habit Tracker App's wiki. Information regarding the app, how to use it, and the development process can be found here.
 
 ## Team Members
 
@@ -12,7 +12,7 @@ Welcome to the Habit Tracker App's wiki! Information regarding the app and the d
 | Gurick Kooner      | kooner   | kooner@ualberta.ca    |
 | Hannah Desmarais   | hdesmara | hdesmara@ualberta.ca  | 
 
-### Roles of each member (Half-way checkpoint)
+## Roles of each member (Half-way checkpoint)
 Leen: Create, test and integrate log in class/ activity, write wiki.\
 Riyaben: create, test and integrate calendar's class/ activity.\
 Sai: create, test and integrate the calendar's class/ activity.\
