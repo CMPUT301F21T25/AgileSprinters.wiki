@@ -12,7 +12,7 @@ Welcome to the Habit Tracker App's wiki! Information regarding the app and the d
 | Gurick Kooner    | kooner   | kooner@ualberta.ca    |
 | Hannah Desmarais | hdesmara | hdesmara@ualberta.ca  | 
 
-# Roles of each member **Half-way checkpoint**
+### Roles of each member (Half-way checkpoint)
 Leen: Create, test and integrate log in class/ activity, write wiki.
 Riyaben: create, test and integrate calendar's class/ activity.
 Sai: create, test and integrate the calendar's class/ activity.
@@ -20,7 +20,7 @@ Hari: create, test and integrate register class/ activity, create base code for 
 Gurick: create, test and integrate the home class/ activity.
 Hannah: create, test and integrate the home class/ activity.
 
-#Team Meetings:
+### Team Meetings:
 Every Tuesday following the end of lab presentations
 7 - 10 - 2021
 21 - 10 - 2021
