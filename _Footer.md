@@ -22,8 +22,8 @@ Hannah: create, test and integrate the home class/ activity.
 
 ### Team Meetings:
 Every Tuesday following the end of lab presentations
-7 - 10 - 2021
-21 - 10 - 2021
-23 - 10 - 2021
+7 - 10 - 2021\
+21 - 10 - 2021\
+23 - 10 - 2021\
 25 - 10 - 2021
 
