@@ -13,14 +13,14 @@ Here is the Habit Tracker App's wiki. Information regarding the app, how to use 
 | Hannah Desmarais   | hdesmara | hdesmara@ualberta.ca  | 
 
 ## Roles of each member (Half-way checkpoint)
-Leen: Create, test and integrate log in class/ activity, write wiki.\
-Riyaben: create, test and integrate calendar's class/ activity.\
-Sai: create, test and integrate the calendar's class/ activity.\
-Hari: create, test and integrate register class/ activity, create base code for the project's classes, and create issues and the project board.\
-Gurick: create, test and integrate the home class/ activity.\
-Hannah: create, test and integrate the home class/ activity.
+* Leen: Create, test and integrate log in class/ activity, write wiki.\
+* Riyaben: create, test and integrate calendar's class/ activity.\
+* Sai: create, test and integrate the calendar's class/ activity.\
+* Hari: create, test and integrate register class/ activity, create base code for the project's classes, and create issues and the project board.\
+* Gurick: create, test and integrate the home class/ activity.\
+* Hannah: create, test and integrate the home class/ activity.
 
-### Weekly goals and meetings
+## Weekly goals and meetings
 **Week 1** (starting Oct 4): plan out the structure of the program, including classes/ activities. Plan out the app's layout in Figma and stories' priorities and risk.
 > Meeting on 07 - 10 - 2021 to accomplish the set goals.
 
