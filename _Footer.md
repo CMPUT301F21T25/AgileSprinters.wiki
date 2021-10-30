@@ -20,10 +20,17 @@ Hari: create, test and integrate register class/ activity, create base code for 
 Gurick: create, test and integrate the home class/ activity.\
 Hannah: create, test and integrate the home class/ activity.
 
-### Team Meetings:
-Every Tuesday following the end of lab presentations\
-7 - 10 - 2021: created backlog, assigned to each member what risks and priority levels to complete, planned the app's storyboard in Figma, and planned the layout of the program's classes.\
-22 - 10 - 2021: created a database in firestore and linked it to the project, discussed the method of authentication.\
-23 - 10 - 2021: fix errors in log in and register (Hari and Leen), create home (Hari, Hannah and Gurick).\
-28 - 10 - 2021: fix integration/ merge issues for home and login.
+### Weekly goals and meetings
+**Week 1** (starting Oct 4): plan out the structure of the program, including classes/ activities. Plan out the app's layout in Figma and stories' priorities and risk.
+> Meeting on 07 - 10 - 2021 to accomplish the set goals.
+
+**Week 2** (starting Oct 11): Finish the app's story board, finish CRC cards, everyone creates their branch.
+> Meeting on 12 - 10 - 2021 after the assigned lab's presentation to accomplish the set goals.
+
+**Week 3** (starting Oct 18): Create base code for classes, connect the program to a firebase database, everyone starts developing their assigned class/ activity.
+> Meeting on 22 - 10 - 2021 to accomplish the set goals and to decide on the method of authentication.\
+> Meeting on 23 - 10 - 2021 to fix errors in log in and register (Hari and Leen), create home (Hari, Hannah and Gurick) and create Calendar (Sai and Riyaben).\
+
+**Week 4** (starting Oct 25): Merge classes/ activities and test each class.
+> Meeting on 28 - 10 - 2021 to fix integration/ merge issues for home and login.
 
