@@ -22,17 +22,17 @@ Here is the Habit Tracker App's wiki. Information regarding the app, how to use 
 
 ## Weekly goals and meetings
 **Week 1** (starting Oct 4): plan out the structure of the program, including classes/ activities. Plan out the app's layout in Figma and stories' priorities and risk.
-> Meeting on 07 - 10 - 2021 to accomplish the set goals.
+> Meeting on Oct 7, 2021 to accomplish the set goals.
 
 **Week 2** (starting Oct 11): Finish the app's story board, finish CRC cards, everyone creates their branch.
-> Meeting on 12 - 10 - 2021 after the assigned lab's presentation to accomplish the set goals.
+> Meeting on Oct 12, 2021 after the assigned lab's presentation to accomplish the set goals.
 
 **Week 3** (starting Oct 18): Create base code for classes, connect the program to a firebase database, everyone starts developing their assigned class/ activity.
-> Meeting on 22 - 10 - 2021 to accomplish the set goals and to decide on the method of authentication.\
-> Meeting on 23 - 10 - 2021 to fix errors in log in and register (Hari and Leen), create home (Hari, Hannah and Gurick) and create Calendar (Sai and Riyaben).
+> Meeting on Oct 22, 2021 to accomplish the set goals and to decide on the method of authentication.\
+> Meeting on Oct 23, 2021 to fix errors in log in and register (Hari and Leen), create home (Hari, Hannah and Gurick) and create Calendar (Sai and Riyaben).
 
 **Week 4** (starting Oct 25): Merge classes/ activities and test each class.
-> Meeting on 28 - 10 - 2021 to fix integration/ merge issues for home and login.
+> Meeting on Oct 28, 2021 to fix integration/ merge issues for home and login.
 
 ## **Project Milestones**
 1. Project 1 Deliverables: 
