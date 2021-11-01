@@ -44,4 +44,7 @@
 3. Project 3 Deliverables:
    1. A nested numbered list
 
+## Notes about the program:
+- 
+
 ## How to use the app
