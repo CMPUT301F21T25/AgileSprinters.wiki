@@ -6,7 +6,7 @@
 | ------------------ | -------- | --------------------- |
 | Leen Alzebdeh      | alzebdeh | alzebdeh@ualberta.ca  |
 | Riyaben Patel      | riyaben  | riyaben@ualberta.ca   |
-| Sai Rasazna Ajerla | ajerla   | ajerla@ualberta.ca    |
+| Sai Ajerla         | ajerla   | ajerla@ualberta.ca    |
 | Hari Bheesetti     | hbheeset | hbheeset@ualberta.ca  |
 | Gurick Kooner      | kooner   | kooner@ualberta.ca    |
 | Hannah Desmarais   | hdesmara | hdesmara@ualberta.ca  | 
