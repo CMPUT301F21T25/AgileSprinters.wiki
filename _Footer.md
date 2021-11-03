@@ -28,10 +28,13 @@
 
 **Week 3** (starting Oct 18): Create base code for classes, connect the program to a firebase database, everyone starts developing their assigned class/ activity.
 > Meeting on Oct 22, 2021 to accomplish the set goals and to decide on the method of authentication.\
-> Meeting on Oct 23, 2021 to fix errors in log in and register (Hari and Leen), create home (Hari, Hannah and Gurick) and create Calendar (Sai and Riyaben).
+> Meeting on Oct 23, 2021 to fix errors in log in and register (Hari and Leen), create home (Hari, Hannah and Gurick) and create Calendar (Sai and Riyaben). Hannah will work on user stories 01.01.01 (add habit), 01.02.01 (plan for days of week), 01.06.01 (limits on title and reason size), and 01.08.01 (view list of habits). Gurick will be creating the navbar and the UI for Home. Sai and Riya will be creating the UI for the calendar. Sai will work on user story 01.07.01 (see what habits for that day) as well as working with Riya on 02.01.01 (denote habit event completed as planned), and 02.02.01 (habit event optional comment up to 20 characters).  
 
 **Week 4** (starting Oct 25): Merge classes/ activities and test each class.
-> Meeting on Oct 28, 2021 to fix integration/ merge issues for home and login.
+> Meeting on Oct 28, 2021 to fix integration/ merge issues for home and login. Hannah will be working on 01.05.01 (delete habit), 01.03.01 (view habit), and 01.04.01 (edit habit). Sai and Riya will be working on 02.04.01 (view habit event), 02.05.01 (edit habit event), 02.06.01 (delete habit event). 
+
+**Week 5** (starting Nov 1st): Integration with database/ finishing deliverables for halfway checkpoint
+> Meeting on Nov 1st, 2021. Discuss database set up and changes made concerning UI. Hannah and Gurick will be creating test cases for Home. Hannah is finalizing user stories, editing the listView to work with the database in home, and providing javadoc comments to code. Hari is integrating user stories for add, edit, and delete for habit to work with the database. Leen is writing testcases for login and providing javadoc comments for login. Leen and Gurick are editing crc cards. Sai and Riya are redoing the UI for calendar as well as writing test cases for calendar and including javadoc comments in their code. Everyone will be helping and contributing to finish remaining deliverables before friday.
 
 ## **Project Milestones**
 1. Project 1 Deliverables:
