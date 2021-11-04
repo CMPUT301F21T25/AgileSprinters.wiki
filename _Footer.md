@@ -50,4 +50,9 @@
 ## Notes about the program:
 - When a user 
 
+## UI Mockup
+The link to the program's Ui mockup can be found [here](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/ui_mockup.png) <br>
+The link for the UI mockup summary can be found [here](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/StorySummary.pdf)
+
 ## How to use the app
+
