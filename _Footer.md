@@ -52,7 +52,7 @@
 
 ## UI Mockup
 The link to the program's Ui mockup can be found [here](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/ui_mockup.png) <br>
-The link for the UI mockup summary can be found [here](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/StorySummary.pdf)
+The link for the UI mockup summary can be found [here](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/Story%20Summary.%20pdf.pdf)
 
 ## How to use the app
 
