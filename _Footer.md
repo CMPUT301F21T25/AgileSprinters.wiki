@@ -15,7 +15,7 @@
 * Leen: Create, test and integrate log in class/ activity, write wiki.
 * Riyaben: create, test and integrate calendar's class/ activity.
 * Sai: create, test and integrate the calendar's class/ activity.
-* Hari: create, test and integrate register class/ activity, create base code for the project's classes, and create issues and the project board.
+* Hari: create, test and integrate register class/ activity, create base code for the project's classes, Database setup for authentication and the firebase database, integrate the database in the code, merge everyone's code so it works without any issues and create issues and the project board.
 * Gurick: create, test and integrate the home class/ activity.
 * Hannah: create, test and integrate the home class/ activity.
 
@@ -28,13 +28,13 @@
 
 **Week 3** (starting Oct 18): Create base code for classes, connect the program to a firebase database, everyone starts developing their assigned class/ activity.
 > Meeting on Oct 22, 2021 to accomplish the set goals and to decide on the method of authentication.\
-> Meeting on Oct 23, 2021 to fix errors in log in and register (Hari and Leen), create home (Hari, Hannah and Gurick) and create Calendar (Sai and Riyaben). Hannah will work on user stories 01.01.01 (add habit), 01.02.01 (plan for days of week), 01.06.01 (limits on title and reason size), and 01.08.01 (view list of habits). Gurick will be creating the navbar and the UI for Home. Sai and Riya will be creating the UI for the calendar. Sai will work on user story 01.07.01 (see what habits for that day) as well as working with Riya on 02.01.01 (denote habit event completed as planned), and 02.02.01 (habit event optional comment up to 20 characters).  
+> Meeting on Oct 23, 2021 to fix errors in log in and register (Hari and Leen), create home (Hari, Hannah and Gurick) and create Calendar (Sai and Riyaben). Hannah will work on user stories 01.01.01 (add habit), 01.02.01 (plan for days of week), 01.06.01 (limits on title and reason size), and 01.08.01 (view list of habits). Gurick will be creating the navbar and the UI for Home. Sai and Riya will be creating the UI for the calendar. Sai will work on user story 01.07.01 (see what habits for that day) as well as working with Riya on 02.01.01 (denote habit event completed as planned), and 02.02.01 (habit event optional comment up to 20 characters). Leen and Hari will be working on the user story US 03.01.01, as well as the authentication database.
 
 **Week 4** (starting Oct 25): Merge classes/ activities and test each class.
-> Meeting on Oct 28, 2021 to fix integration/ merge issues for home and log in. Hannah will be working on 01.05.01 (delete habit), 01.03.01 (view habit), and 01.04.01 (edit habit). Sai and Riya will be working on 02.04.01 (view habit event), 02.05.01 (edit habit event), 02.06.01 (delete habit event). 
+> Meeting on Oct 28, 2021 to fix integration/ merge issues for home and log in. Hannah will be working on 01.05.01 (delete habit), 01.03.01 (view habit), and 01.04.01 (edit habit). Sai and Riya will be working on 02.04.01 (view habit event), 02.05.01 (edit habit event), 02.06.01 (delete habit event). Hari will be working on setting up the firebase database and integrating the database with the code(For habit and habit events).
 
 **Week 5** (starting Nov 1st): Integration with database/ finishing deliverables for halfway checkpoint
-> Meeting on Nov 1st, 2021. Discuss database set up and changes made concerning UI. Hannah and Gurick will be creating test cases for Home. Hannah is finalizing user stories, editing the listView to work with the database in home, and providing javadoc comments to code. Hari is integrating user stories for add, edit, and delete for habit to work with the database. Leen is writing testcases for login and providing javadoc comments for login. Leen and Gurick are editing crc cards. Sai and Riya are redoing the UI for calendar as well as writing test cases for calendar and including javadoc comments in their code. Everyone will be helping and contributing to finish remaining deliverables before friday.
+> Meeting on Nov 1st, 2021. Discuss database set up and changes made concerning UI. Hannah and Gurick will be creating test cases for Home. Hannah is finalizing user stories, editing the listView to work with the database in home, and providing javadoc comments to code. Hari is integrating user stories for add, edit, and delete for habit to work with the database. Leen is writing testcases for login and providing javadoc comments for login. Leen and Gurick are editing crc cards. Sai and Riya are redoing the UI for calendar as well as writing test cases for calendar and including javadoc comments in their code. Everyone will be helping and contributing to finish remaining deliverables before Friday. Hari will work on merging everyone's code and testing for the Register activity and fix the project board according to the given feed back.
 
 ## **Project Milestones**
 1. Project 1 Deliverables:
@@ -48,7 +48,13 @@
    1. A nested numbered list
 
 ## Notes about the program:
-- There is a bug in the viewEditHabitFragment. If a user presses buttons for the days of the week and then presses cancel, the changes do not get made to the habit or the database but if the same object is the list is pressed again, the buttons are still colored with the buttons pressed before hitting cancel. This will be fixed by the final checkpoint.
+- There is a bug in the viewEditHabitFragment. If a user presses buttons for the days of the week and then presses cancel, the changes do not get made to the habit or the database but if the same object is the list is pressed again, the buttons are still coloured with the buttons pressed before hitting cancel. This will be fixed by the final checkpoint.
+- There is no logout button currently so if a user is logged in, we need to clear cache and storage everytime we need either use the Register or Login page.
+- The ID signature in the database for both Habit Id and Habit event Id is currently the same, so there is very slim chance of a habit having the same id as the Habit event.
+- Currently, we cannot add a Habit event on a day it is already scheduled, We plan on implementing this in the future.
+- Currently, the app doesn't display any user info.
+- All of the issues mentioned above will be addressed in the near future.
+- We tried to get the github actions to work but we kept getting the missing gradle file error while building. We will try to address this with a TA during the next lab.
 
 ## UI Mockup
 The link to the program's UI mockup can be found [here ](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/UI_Mockup.pdf) <br>
