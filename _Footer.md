@@ -56,6 +56,7 @@
 - The Forum button and notification button currently are not connected to anything, since in our half checkpoint does not include these features.
 - All of the issues mentioned above will be addressed in the near future.
 - We tried to get the github actions to work but we kept getting the missing gradle file error while building. We will try to address this with a TA during the next lab.
+-  Sign out and delete user are features to be added by the final checkpoint
 
 
 ## CRC Cards
