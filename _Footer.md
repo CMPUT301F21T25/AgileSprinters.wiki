@@ -51,8 +51,9 @@
 - There is a bug in the viewEditHabitFragment. If a user presses buttons for the days of the week and then presses cancel, the changes do not get made to the habit or the database but if the same object is the list is pressed again, the buttons are still coloured with the buttons pressed before hitting cancel. This will be fixed by the final checkpoint.
 - There is no logout button currently so if a user is logged in, we need to clear cache and storage everytime we need either use the Register or Login page.
 - The ID signature in the database for both Habit Id and Habit event Id is currently the same, so there is very slim chance of a habit having the same id as the Habit event.
-- Currently, we cannot add a Habit event on a day it is already scheduled, We plan on implementing this in the future.
+- Currently, we cannot add a Habit event on a day it is not already scheduled, We plan on implementing this in the future.
 - Currently, the app doesn't display any user info.
+- The Forum button and notification button currently are not connected to anything, since in our half checkpoint does not include these features.
 - All of the issues mentioned above will be addressed in the near future.
 - We tried to get the github actions to work but we kept getting the missing gradle file error while building. We will try to address this with a TA during the next lab.
 
@@ -85,3 +86,6 @@ To access the calendar page, click on the calendar icon, which is the second ico
 * The user can add a completed event for the current day. These completed events are now shown in the second half of the screen. They either appear with the comment or simply by their habit title. These events can be viewed, modified, or deleted at any time. To do so, the user must first tap on the event to which they want to make changes. The user will then be prompted with a pop-up asking for the updates.<br>
 <p> To edit an event, the user can change the information in the fields as desired and then click Save. The user can delete an event by using the delete button. </p>
 <p>The user would be unable to create/add completed events for the past or future but they can view/edit events from the past. To do so, the user can go to the bottom of the screen and press the "view past events" button. This displays a calendar, and the user may select the day they want to view. After entering a date, the user can see which habits were actually planned for that day as well as which events were performed.</p>
+
+### Other Screens
+The Forum button and notification button currently are not connected to anything, since in our half checkpoint does not include these features.
