@@ -12,12 +12,12 @@
 | Hannah Desmarais   | hdesmara | hdesmara@ualberta.ca  | 
 
 ### Roles of Each Member (Half-way checkpoint)
-* Leen: Create, test and integrate log in class/ activity, write wiki.
-* Riyaben: create, test and integrate calendar's class/ activity.
-* Sai: create, test and integrate the calendar's class/ activity.
-* Hari: create, test and integrate register class/ activity, create base code for the project's classes, Database setup for authentication and the firebase database, integrate the database in the code, merge everyone's code so it works without any issues and create issues and the project board.
-* Gurick: create, test and integrate the home class/ activity.
-* Hannah: create, test and integrate the home class/ activity.
+* Leen: Create, test and integrate log in activity, write wiki.
+* Riyaben: create, test and integrate calendar's activity and all the files related to it.
+* Sai: create, test and integrate the calendar's activity and all the files related to it..
+* Hari: create, test and integrate register activity, create base code for the project's classes, Database setup for authentication and the firebase database, integrate the database in the code, merge everyone's code so it works without any issues and create issues and the project board.
+* Gurick: create, test and integrate the home activity and all the files related to it.
+* Hannah: create, test and integrate the home activity and all the files related to it..
 
 ## Weekly Goals and Meetings
 **Week 1** (starting Oct 4): plan out the structure of the program, including classes/ activities. Plan out the app's layout in Figma and stories' priorities and risk.
