@@ -57,9 +57,12 @@
 - All of the issues mentioned above will be addressed in the near future.
 - We tried to get the github actions to work but we kept getting the missing gradle file error while building. We will try to address this with a TA during the next lab.
 
-## UI Mockup
-The link to the program's UI mockup can be found [here ](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/UI_Mockup.pdf) <br>
-The link for the UI mockup summary can be found [here](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/Story%20Summary.%20pdf.pdf)
+
+## CRC Cards
+They are found [here](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/CRC%20cards.pdf)
+
+## UML
+They are found [here](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/UML.png)
 
 ## How to use the app
 ### Log In, Register Screen
