@@ -42,10 +42,11 @@
 2. Project 2 Deliverables:
    1. [User Interface Mockeup](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/ui_mockup.png)
    2. [Storyboard Summary](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/StorySummary.pdf)
-   3. [Read Me and CRC cards](https://github.com/CMPUT301F21T25/AgileSprinters/tree/main/doc#readme)
+   3. [Read Me](https://github.com/CMPUT301F21T25/AgileSprinters/tree/main/doc#readme)
+   4. [CRC cards](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/CRC%20cards.pdf)
    4. [Product Backlog](https://github.com/CMPUT301F21T25/AgileSprinters/projects/1)
 3. Project 3 Deliverables:
-   1. A nested numbered list
+   1. UMLfor the project [here](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/UML.png)
 
 ## Notes about the program:
 - There is a bug in the viewEditHabitFragment. If a user presses buttons for the days of the week and then presses cancel, the changes do not get made to the habit or the database but if the same object is the list is pressed again, the buttons are still coloured with the buttons pressed before hitting cancel. This will be fixed by the final checkpoint.
