@@ -11,13 +11,21 @@
 | Gurick Kooner      | kooner   | kooner@ualberta.ca    |
 | Hannah Desmarais   | hdesmara | hdesmara@ualberta.ca  | 
 
-### Roles of Each Member (Half-way checkpoint)
-* Leen: Create, test and integrate log in activity, write wiki.
-* Riyaben: create, test and integrate calendar's activity and all the files related to it.
-* Sai: create, test and integrate the calendar's activity and all the files related to it..
+### Roles of Each Member (Half-way Checkpoint)
+* Leen: Create, test and integrate log in activity, write wiki, UML, and CRC cards.
+* Riyaben: create, test and integrate calendar's activity and all the files related to it. Updating project board to have story points.
+* Sai: create, test and integrate the calendar's activity and all the files related to it. Write "How to Use" for calendar.
 * Hari: create, test and integrate register activity, create base code for the project's classes, Database setup for authentication and the firebase database, integrate the database in the code, merge everyone's code so it works without any issues and create issues and the project board.
-* Gurick: create, test and integrate the home activity and all the files related to it.
-* Hannah: create, test and integrate the home activity and all the files related to it..
+* Gurick: Create, and integrate the navigation bar and all files related to it. Also helped with the home activity. Helped with the CRC cards and UML.
+* Hannah: Create, test and integrate the home activity and all the files related to it. Updating project board to have story points. Write "How to Use" for the home activity/login.
+
+### Roles of Each Member (Final Checkpoint)
+* Leen: Create, test and integrate geolocation to habit event and all files related to it and update CRC cards. Create a sign out button and a delete account option on the edit user screen. Add forgot password to login.
+* Riyaben: Create, test, and integrate the forum activity and all files related to it. Addressing feedback for the calendar. Updating storyboard and the "How to Use" section of the wiki.
+* Sai: Create, test, and integrate the forum activity and all files related to it. Helped set up the database for forum. Share button for private events. 
+* Hari: Create, test, and integrate the follower/following activity and all files related to it including database. Helped set up the database for forum. Create, test and integrate other user screen and files related to it. Create, integrate and test the edit user screen and files related to it. 
+* Gurick: Create, test and integrate the camera and image retrieval for habit events and all files related to it. Helped set up the database for forum. Update UML.
+* Hannah: Integrate database into code for accept or declining follow requests and requesting to follow another user. Create follow button in other user screen. Create, test, and integrate Notifications activity and all files related to it. Add manual reordering to habits and add positions to database. Update the wiki. 
 
 ## Weekly Goals and Meetings
 **Week 1** (starting Oct 4): plan out the structure of the program, including classes/ activities. Plan out the app's layout in Figma and stories' priorities and risk.
@@ -36,6 +44,16 @@
 **Week 5** (starting Nov 1st): Integration with database/ finishing deliverables for halfway checkpoint
 > Meeting on Nov 1st, 2021. Discuss database set up and changes made concerning UI. Hannah and Gurick will be creating test cases for Home. Hannah is finalizing user stories, editing the listView to work with the database in home, and providing javadoc comments to code. Hari is integrating user stories for add, edit, and delete for habit to work with the database. Leen is writing testcases for login and providing javadoc comments for login. Leen and Gurick are editing crc cards. Sai and Riya are redoing the UI for calendar as well as writing test cases for calendar and including javadoc comments in their code. Everyone will be helping and contributing to finish remaining deliverables before Friday. Hari will work on merging everyone's code and testing for the Register activity and fix the project board according to the given feed back.
 
+**Week 6** (starting Nov 8th): Code review/starting new activities
+> Meeting on Nov 10th, 2021. Meeting to discuss better coding conventions and what to look out for while completing code review. Chose to give group a small break for reading week and keep responsibilities light. Each group of two that worked on an activity will be doing code review for a different set of two so everyone is doing code review for one another. Hannah will start the UI for notifications. Hari will start UI for follow following. Sai and Riya will start to make UI for forum. Gurick will begin to work on the camera. Leen will be adding a forgot password button to login. 
+
+**Week 7** (starting Nov 15th): Starting user stories for final checkpoint/work on demo feedback
+> Meeting on Nov 16th. Start separating user stories for people to work on. Leen will be working on US 06.01.01 (optional location on habit event). Gurick will be working on US 02.03.01 (optional photograph for habit events). Sai will be doing US 01.09.01 (for each habit on the list, a visual indicator to show how closely I am following its plan over time). Hari will be working on US 05.03.01 (viewing public events of other users and visual indicators of people you follow) with Sai as well as creating the other user screen. Sai will be creating the search bar on forum. Hannah will be working on US 05.02.01 (allow a user to follow public habits) as well as fixing the weekday bug. Riya will be changing the calendar screen to bring up the date picker on a Calendar title click. She will also work on displaying a warning on an event deletion and putting constraints on the length of time a habit event can be. 
+
+**Week 8** (starting Nov 22nd): Continue user stories
+> Meeting on Nov 23rd. Meeting to track current status of user stories and continue to divide tasks. Leen will be working on US 06.01.02 (habit event to be specified using a map within the app, with the current phone position as the default location) and working on the delete user and sign out option. Hari will be making an edit user screen and adding followers/following to the info on the home screen. Gurick will be working on US 02.03.02 (photograph for a habit event to be taken with the camera within the app). Sai, Gurick and Hari will be setting up the database to work with forum posts. Riya and Sai will be connecting the habit events to the forum. Sai and Gurick will be connecting photos to the database. Sai will be making a share button for private habit events for manual sharing. Hannah will be doing US 01.08.02 (manual reordering of habits) and US 05.01.01(ask another doer to follow all their public habits).\ 
+> Meeting on Nov 26th. Meeting to test all features of the app on multiple different devices. Each person will fix bugs found within the things that they coded. Javadoc will be done by each member on the classes they created/edited. Testing will be created by each member for the things they created/edited. Gurick will be updating UML. Leen will be updating CRC cards. Hannah will be updating the wiki. Riya will be updating the storyboard and "How to Use" section of the wiki. Code review will be done by Sai and Hari.
+
 ## **Project Milestones**
 1. Project 1 Deliverables:
    1. [Team Members List](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/team.txt)
@@ -49,18 +67,12 @@
    1. Feedback, mainly in regards to github tools and CRC cards, was addressed
    2. UML for the project [here](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/UML.png)
    3. All the code was documented and classes were tested
+4. Project 4 Deliverables:
+   1. Feedback addressed for layering UML, adding scrum meeting info for demo week and previous week, updating mockup, and adding missing features. 
+   2. Github actions fixed.
 
 ## Notes about the program:
-- There is a bug in the viewEditHabitFragment. If a user presses buttons for the days of the week and then presses cancel, the changes do not get made to the habit or the database but if the same object is the list is pressed again, the buttons are still coloured with the buttons pressed before hitting cancel. This will be fixed by the final checkpoint.
-- There is no logout button currently so if a user is logged in, we need to clear cache and storage everytime we need either use the Register or Login page.
 - The ID signature in the database for both Habit Id and Habit event Id is currently the same, so there is very slim chance of a habit having the same id as the Habit event.
-- Currently, we cannot add a Habit event on a day it is not already scheduled, We plan on implementing this in the future.
-- Currently, the app doesn't display any user info.
-- The Forum button and notification button currently are not connected to anything, since in our half checkpoint does not include these features.
-- All of the issues mentioned above will be addressed in the near future.
-- We tried to get the github actions to work but we kept getting the missing gradle file error while building. We will try to address this with a TA during the next lab.
--  Sign out and delete user are features to be added by the final checkpoint
-
 
 ## CRC Cards
 They are found [here](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/CRC%20cards.pdf)
