@@ -70,6 +70,7 @@
 4. Project 4 Deliverables:
    1. Feedback addressed for layering UML, adding scrum meeting info for demo week and previous week, updating mockup, and adding missing features. 
    2. Github actions fixed.
+   3. All code tested and documented.
 
 ## Notes about the program:
 - The ID signature in the database for both Habit Id and Habit event Id is currently the same, so there is very slim chance of a habit having the same id as the Habit event.
