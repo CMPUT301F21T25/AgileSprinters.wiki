@@ -58,10 +58,11 @@
 1. Project 1 Deliverables:
    1. [Team Members List](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/team.txt)
 2. Project 2 Deliverables:
-   1. [User Interface Mockup/Storyboard Summary](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/Story%20Board.pdf)
-   2. [Read Me](https://github.com/CMPUT301F21T25/AgileSprinters/tree/main/doc#readme)
-   3. [CRC cards](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/CRC%20Cards.pdf)
-   4. [Product Backlog](https://github.com/CMPUT301F21T25/AgileSprinters/projects/1)
+   1. [User Interface Mockup](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/UI_MockUp.pdf)
+   2. [Storyboard Summary/How to Use](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/Story%20Board.pdf)
+   3. [Read Me](https://github.com/CMPUT301F21T25/AgileSprinters/tree/main/doc#readme)
+   4. [CRC cards](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/CRC%20Cards.pdf)
+   5. [Product Backlog](https://github.com/CMPUT301F21T25/AgileSprinters/projects/1)
 3. Project 3 Deliverables:
    1. Feedback, mainly in regards to github tools and CRC cards, was addressed
    2. UML for the project [here](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/UML.png)
@@ -75,10 +76,13 @@
 - The ID signature in the database for both Habit Id and Habit event Id is currently the same, so there is very slim chance of a habit having the same id as the Habit event.
 
 ## CRC Cards
-They are found [here](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/CRC%20cards.pdf)
+They are found [here](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/CRC%20Cards.pdf)
 
 ## UML
 This can be found [here](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/UML.png)
 
 ## How to use the app/Storyboard Summary
+This can be found [here](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/UI_MockUp.pdf)
+
+## UI Mockup
 This can be found [here](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/Story%20Board.pdf)
