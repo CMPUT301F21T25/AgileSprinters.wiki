@@ -75,6 +75,9 @@
 ## Notes about the program:
 - The ID signature in the database for both Habit Id and Habit event Id is currently the same, so there is very slim chance of a habit having the same id as the Habit event.
 - When a user clicks the map for the first time they will have to give the app permission to get the devices location. After giving permission they will need to click back and then click the map icon again to get the pin and location on the map.
+**************************************************************************************************************************************************
+- Before running tests, please make sure you grant the app permission to get your location first by adding a habit event and clicking the map icon.
+**************************************************************************************************************************************************
 
 ## CRC Cards
 They are found [here](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/CRC%20Cards.pdf)
