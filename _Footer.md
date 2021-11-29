@@ -13,18 +13,18 @@
 
 ### Roles of Each Member (Half-way Checkpoint)
 * Leen: Create, test and integrate log in activity, write wiki, UML, and CRC cards.
-* Riyaben: create, test and integrate calendar's activity and all the files related to it. Updating project board to have story points.
-* Sai: create, test and integrate the calendar's activity and all the files related to it. Write "How to Use" for calendar.
+* Riyaben: create, test and integrate calendar's activity and all the files related to it. Updating project board to have story points. Write "How to Use" for calendar. 
+* Sai: create, test and integrate the calendar's activity and all the files related to it. Assist and help other team members in fixing errors. 
 * Hari: create, test and integrate register activity, create base code for the project's classes, Database setup for authentication and the firebase database, integrate the database in the code, merge everyone's code so it works without any issues and create issues and the project board.
 * Gurick: Create, and integrate the navigation bar and all files related to it. Also helped with the home activity. Helped with the CRC cards and UML.
 * Hannah: Create, test and integrate the home activity and all the files related to it. Updating project board to have story points. Write "How to Use" for the home activity/login.
 
 ### Roles of Each Member (Final Checkpoint)
 * Leen: Create, test and integrate geolocation to habit event and all files related to it and update CRC cards. Create a sign out button and a delete account option on the edit user screen. Add forgot password to login.
-* Riyaben: Create, test, and integrate the forum activity and all files related to it. Addressing feedback for the calendar. Updating storyboard and the "How to Use" section of the wiki.
-* Sai: Create, test, and integrate the forum activity and all files related to it. Helped set up the database for forum. Share button for private events. 
-* Hari: Create, test, and integrate the follower/following activity and all files related to it including database. Helped set up the database for forum. Create, test and integrate other user screen and files related to it. Create, integrate and test the edit user screen and files related to it. 
-* Gurick: Create, test and integrate the camera and image retrieval for habit events and all files related to it. Helped set up the database for forum. Update UML.
+* Riyaben: Create, test, and integrate the forum activity and all files related to it. Addressing feedback for the calendar. Updating storyboard and the "How to Use" section of the wiki. Create warning pop ups for deletion in user calendar. Assit in the set up of forum page. Set up progress bar in Home to track progress.
+* Sai: Create, test, and integrate the forum activity and all files related to it. Helped set up the database for the forum. Set up the search bar to look for other users in the app. Create a share functionality for private events to be shared with the forum. Create delete image/location in habit events. Fix XML files for user and calendar screen. Fix leftover errors at the end and make sure the functionality of the app is optimal.
+* Hari: Create, test, and integrate the follower/following activity and all files related to it including the database. Helped set up the database for the forum. Create, test, and integrate other user screen and files related to it. Create, integrate and test the edit user screen and files related to it. 
+* Gurick: Create, test, and integrate the camera and image retrieval for habit events and all files related to it. Helped set up the database for the forum. Update UML.
 * Hannah: Integrate database into code for accept or declining follow requests and requesting to follow another user. Create follow button in other user screen. Create, test, and integrate Notifications activity and all files related to it. Add manual reordering to habits and add positions to database. Update the wiki. 
 
 ## Weekly Goals and Meetings
