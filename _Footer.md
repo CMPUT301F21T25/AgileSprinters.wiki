@@ -61,7 +61,7 @@
    1. [User Interface Mockeup](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/UI_Mockup.pdf)
    2. [Storyboard Summary](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/Story%20Summary.%20pdf.pdf)
    3. [Read Me](https://github.com/CMPUT301F21T25/AgileSprinters/tree/main/doc#readme)
-   4. [CRC cards](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/CRC%20cards.pdf)
+   4. [CRC cards](https://github.com/CMPUT301F21T25/AgileSprinters/blob/main/doc/CRC_cards.pdf)
    5. [Product Backlog](https://github.com/CMPUT301F21T25/AgileSprinters/projects/1)
 3. Project 3 Deliverables:
    1. Feedback, mainly in regards to github tools and CRC cards, was addressed
